@@ -12,6 +12,26 @@ A desktop based airline reservation system developed using Java Swing and MySQL.
 - Cancel Ticket
 - Boarding Pass Generation
 
+## Screenshots
+
+### Login Screen
+![Login](screenshots/Login.png)
+
+### Home Screen
+![Home](screenshots/Home.png)
+
+### Add Customer
+![Add Customer](screenshots/Add_Customer.png)
+
+### Booking
+![Booking](screenshots/Booking.png)
+
+### Cancellation
+![Cancellation](screenshots/Cancellation.png)
+
+### Boarding Pass
+![Boarding Pass](screenshots/boarding_pass.png)
+
 ## Technologies Used
 
 Java  
